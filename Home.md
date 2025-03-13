@@ -1,4 +1,5 @@
-# Welcome to the feedx wiki!
+# Welcome to the Feedx wiki!
+![image](https://github.com/user-attachments/assets/f32eeb58-8585-47ce-8fff-83579415bcee)
 
 1. SignUp with a account
 2. Go To Dashboard
