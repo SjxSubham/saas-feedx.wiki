@@ -15,4 +15,4 @@
 7. Thanks, ur feedback will be collected automatically
 
 
-### Star the repo , it will motivate me
+### Star the repo ⭐ , it will motivate me
